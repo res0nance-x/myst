@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left half: solid decoded cyan-to-magenta geometric M -->
+    <group>
+        <clip-path android:pathData="M0,0 L58,0 L50,108 L0,108 Z" />
+        <path android:pathData="M27,78 L27,30 L38,30 L54,53 L70,30 L81,30 L81,78 L71,78 L71,47 L56.5,67.5 L51.5,67.5 L37,47 L37,78 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="56"
+                    android:endY="78"
+                    android:startX="27"
+                    android:startY="30"
+                    android:type="linear">
+                    <item
+                        android:color="#FF38E8FF"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#FF8C7BFF"
+                        android:offset="0.55" />
+                    <item
+                        android:color="#FFE056FD"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Right half: encoded interference-stripe M -->
+    <group>
+        <clip-path android:pathData="M58,0 L108,0 L108,108 L50,108 Z" />
+        <clip-path android:pathData="M27,78 L27,30 L38,30 L54,53 L70,30 L81,30 L81,78 L71,78 L71,47 L56.5,67.5 L51.5,67.5 L37,47 L37,78 Z" />
+
+        <!-- Subtle dark base under the stripes -->
+        <path
+            android:fillColor="#331E293B"
+            android:pathData="M27,30h54v48h-54z" />
+
+        <!-- 15 deg / parallel carrier stripes inside the right half of the M -->
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="-22">
+            <path android:fillColor="#FFD0E2F2" android:pathData="M20,24h80v2.6h-80z" />
+            <path android:fillColor="#FF67D8EE" android:pathData="M20,29.5h80v2.6h-80z" />
+            <path android:fillColor="#FFD0E2F2" android:pathData="M20,35h80v2.6h-80z" />
+            <path android:fillColor="#FF9FB0C7" android:pathData="M20,40.5h80v2.6h-80z" />
+            <path android:fillColor="#FFD0E2F2" android:pathData="M20,46h80v2.6h-80z" />
+            <path android:fillColor="#FF67D8EE" android:pathData="M20,51.5h80v2.6h-80z" />
+            <path android:fillColor="#FFD0E2F2" android:pathData="M20,57h80v2.6h-80z" />
+            <path android:fillColor="#FF9FB0C7" android:pathData="M20,62.5h80v2.6h-80z" />
+            <path android:fillColor="#FFD0E2F2" android:pathData="M20,68h80v2.6h-80z" />
+            <path android:fillColor="#FF67D8EE" android:pathData="M20,73.5h80v2.6h-80z" />
+            <path android:fillColor="#FFD0E2F2" android:pathData="M20,79h80v2.6h-80z" />
+            <path android:fillColor="#FF9FB0C7" android:pathData="M20,84.5h80v2.6h-80z" />
+        </group>
+    </group>
+
+    <!-- Diagonal decode scan-line clipped to the M silhouette -->
+    <group>
+        <clip-path android:pathData="M27,78 L27,30 L38,30 L54,53 L70,30 L81,30 L81,78 L71,78 L71,47 L56.5,67.5 L51.5,67.5 L37,47 L37,78 Z" />
+        <path
+            android:pathData="M58,24 L50,84"
+            android:strokeColor="#FFE6FFFF"
+            android:strokeWidth="1.6" />
+    </group>
+</vector>
